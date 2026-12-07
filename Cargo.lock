@@ -180,6 +180,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "mtt"
+version = "0.1.0"
+dependencies = [
+ "libc",
+ "mtui",
+]
+
+[[package]]
 name = "mtui"
 version = "0.1.0"
 dependencies = [

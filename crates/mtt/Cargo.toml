@@ -1,0 +1,9 @@
+[package]
+name = "mtt"
+version.workspace = true
+edition.workspace = true
+description = "A tiny, fast time tracker: log what you just finished, see your day and week (utt-compatible log)"
+
+[dependencies]
+libc.workspace = true
+mtui.workspace = true

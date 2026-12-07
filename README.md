@@ -11,6 +11,7 @@ A small family of fast, low-bandwidth terminal programs written in Rust. They sh
 | [`mjira`](crates/mjira) | A Jira client (Cloud and Server): your issues, favourite filters and JQL search, a project board where `<` `>` move cards through the workflow, issue view with transitions, assign, comment, labels, work logs, attachments inline | ~2 MB |
 | [`msql`](crates/msql) | A SQL client: write queries in mvi with completion from the database's schema (tables after `FROM`, `alias.` columns, functions), save them, run them and browse the results. Cloudflare D1, PostgreSQL (via `psql`) and local SQLite files | ~2 MB |
 | [`mgrade`](crates/mgrade) | A grade predictor: a course's grading rules and your scores in one text file; shows where you stand, projects the rest and says what average you need on the remaining work for each letter. Drop-lowest, minimum-exam-average rules, absence penalties, what-if scores | ~0.6 MB |
+| [`mtt`](crates/mtt) | A time tracker in the spirit of utt: log what you just finished and it counts the time since the last entry. A day view with a project-coloured timeline, a week view, completion of past names, edit / move / undo, and a utt-compatible log | ~0.6 MB |
 | [`mtheme`](crates/mtheme) | Pick a colour theme for each app independently (Classic and the four Evergarden seasons), with a live preview, and switch terminals such as kitty, ghostty and alacritty, and Firefox, too. Running apps follow within a second; `Ctrl-T` in any app steps to the next theme, `:theme NAME` in mvi | ~0.4 MB |
 | [`mdiff`](crates/mdiff) | mvi with a live diff drawn in: the changed files of a git tree beside the file itself, removed lines shown inline, unchanged stretches folded, editable as you watch; plus a notes file and the code it points at, and an explanation log | ~1.5 MB |
 | [`mmd`](crates/mmd) | A markdown renderer: clean printable HTML, a live-reloading browser preview, and scroll sync with mvi (`:mmd`) | ~0.6 MB |
@@ -58,6 +59,7 @@ crates/mjira/       Jira client
 crates/msql/        SQL client (D1, PostgreSQL, SQLite)
 crates/mmd/         markdown to HTML, live preview server
 crates/mdiff/       live git diff viewer with an editor pane
+crates/mtt/         time tracker
 crates/mgrade/      grade predictor and viewer
 crates/mtheme/      per-app and terminal colour themes
 crates/mhttp/       shared HTTP client
